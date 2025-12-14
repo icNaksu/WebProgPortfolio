@@ -1,0 +1,124 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f9;
+    color: #333;
+}
+
+.navbar {
+    background-color: #222;
+    padding: 15px 0;
+    text-align: center;
+}
+
+.navbar h2 a {
+    color: white;
+    text-decoration: none;
+    font-size: 20px;
+    padding: 0 15px;
+}
+
+.navbar a:hover {
+    text-decoration: underline;
+    color: aqua;
+}
+
+.container {
+    display: flex;
+    width: 90%;
+    margin: 20px auto;
+    gap: 20px;
+}
+
+.left, .right {
+    flex: 1;
+}
+
+#about {
+    background: white;
+    padding: 88px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+#about img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    display: block;
+    margin: 20px auto;
+}
+
+.info-box {
+    background: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+ul {
+    list-style: none;
+}
+
+ul li {
+    background: #e4e7eb;
+    padding: 8px;
+    border-radius: 4px;
+    margin-bottom: 6px;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 10px 20px;
+    background-color: #0078ff;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 6px;
+    transition: 0.3s ease;
+}
+
+.btn:hover {
+    background-color: #005fcc;
+    transform: scale(1.05);
+}
+
+.send-btn {
+    background-color: #28a745;
+}
+
+.send-btn:hover {
+    background-color: #1f8b3a;
+}
+
+.message-form {
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.message-form input,
+.message-form textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #aaa;
+    border-radius: 6px;
+    font-size: 15px;
+    outline: none;
+}
+
+.message-form input:focus,
+.message-form textarea:focus {
+    border-color: #0078ff;
+    box-shadow: 0 0 5px rgba(0, 120, 255, 0.4);
+}
+
+
